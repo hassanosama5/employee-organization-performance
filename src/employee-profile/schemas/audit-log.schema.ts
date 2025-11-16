@@ -2,7 +2,7 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
 import { Document, Types, Schema as MongooseSchema } from 'mongoose'; // ✅ Import Schema as MongooseSchema
 
-export type AuditLogDocument = AuditLog & Document;
+export type AuditLogDocument = AuditLog & Document; //hassan
 
 @Schema({ timestamps: true })
 export class AuditLog {
